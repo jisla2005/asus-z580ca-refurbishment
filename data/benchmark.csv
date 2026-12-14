@@ -1,0 +1,5 @@
+phase,sample,total_ram_kib,free_reclaimable_kib,used_ram_kib,lost_ram_kib,cpu_percent,swap_used_kib,uptime_seconds,display_state,battery_temp_c
+baseline,1,3989532,2530004,1344084,115444,3.2,0,,not_recorded,
+final,1,3989308,2818710,1103757,66841,0.7,0,822.28,on,27.8
+final,2,3989308,2818390,1104052,66866,0.9,0,884.19,on,27.8
+final,3,3989308,2818370,1104164,66774,4.5,0,946.00,on,27.8
